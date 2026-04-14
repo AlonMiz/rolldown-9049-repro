@@ -1,0 +1,11 @@
+{
+  "name": "rolldown-9049-repro",
+  "version": "1.0.0",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "generate": "node generate.mjs",
+    "build": "node build.mjs",
+    "compare": "bash compare.sh"
+  }
+}
